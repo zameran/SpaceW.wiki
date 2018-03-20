@@ -28,18 +28,18 @@ Let's look at folders inside:
 * **Test** - Contains WIP versions of shaders. Nothing interesting, can be easily ignored.
 
 Let's look at individual files:
-0. _Core_ (See 'Core' sections for more info):
+1. _Core_ (See 'Core' sections for more info):
      * **Core.cginc** - Include file for all shaders in most cases. Contains global variables, macros, methods and functions, which functionality should be applied globally. For example: Pre-Pass HDR, generic Producer/Layer vertex/pixel subprograms, Logarithmic Depth Buffer macros.
-1. _Atmosphere_ (See 'Atmosphere' section for more info):
+2. _Atmosphere_ (See 'Atmosphere' section for more info):
      * **CopyInscatter[1/N].compute** - Inscatter table I/O unit. Used in atmosphere preprocessing or realtime baking.
      * **CopyIrradiance.compute** - Irradiance table I/O unit. Used in atmosphere preprocessing or realtime baking.
      * **Inscatter[1/N/S].compute** - Inscatter table calculation unit. Used in atmosphere preprocessing or realtime baking.
      * **Irradiance[1/N].compute** - Irradiance table calculation unit. Used in atmosphere preprocessing or realtime baking.
      * **Transmittance.compute** - Transmittance table calculation unit. Used in atmosphere preprocessing or realtime baking.
      * **SpaceAtmospherePreprocess.cginc** - Include file for all compute units of atmosphere preprocessing or realtime baking. Contains all methods and functions to preprocess atmosphere tables.
-2. _Noise Engine_ (See 'Noise Engine' section for more info):
+3. _Noise Engine_ (See 'Noise Engine' section for more info):
      * **TCCommon.cginc** - Include file, library, contains all methods and functions for generic noise generation.
      * **TC[Gasgiant/Planet/Selena/Sun/Terra].cginc** - Include file, library, contains all methods and functions for noise-based landscape generation. One file
-3. _Utils_
+4. _Utils_
      * **Math.cginc** - Include file, contains generic math methods, functions and constants.
      * **Time.cginc** - Include file, contains time-dependent variables. For example: Time.realtimeSinceStartup.
